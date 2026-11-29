@@ -140,6 +140,8 @@ a.scheda:hover .scheda-titolo { color: var(--blu); }
 .scheda-titolo { font-family: var(--serif); font-size: 22px; font-weight: 700; line-height: 1.25; color: var(--blu-scuro); }
 .scheda-testo { font-size: 16px; color: var(--testo-2); line-height: 1.55; margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .scheda-azione { font-size: 15px; color: var(--testo-3); }
+.scheda-corpo { flex: 1; }
+.scheda-leggi { margin-top: auto; padding-top: 4px; font-size: 15px; font-weight: 600; color: var(--verde); }
 
 .attivita { background: var(--bianco); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 28px; display: flex; flex-direction: column; gap: 12px; }
 .attivita h3 { font-family: var(--sans); font-size: 20px; color: var(--testo); }

@@ -13,6 +13,7 @@
     <time class="scheda-data" datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time>
     <span class="scheda-titolo">{{ n.data.title }}</span>
     {%- if n.data.excerpt %}<p class="scheda-testo">{{ n.data.excerpt }}</p>{% endif %}
+    <span class="scheda-leggi">Continua a leggere →</span>
   </div>
 </a>
 {%- endmacro -%}
