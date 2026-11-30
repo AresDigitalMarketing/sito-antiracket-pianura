@@ -3,6 +3,7 @@ title: Presentazione del fumetto “La scelta di Giacomo”
 titolo_righe: |-
   Presentazione del fumetto
   “La scelta di Giacomo”
+a_capo_pagina: true
 date: 2025-11-01
 cover: /uploads/fotogallery/presentazione-fumetto-la-scelta-di-giacomo/12.webp
 descrizione: ''

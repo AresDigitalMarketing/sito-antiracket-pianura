@@ -98,7 +98,8 @@ collections:
       default: { field: date, direction: descending }
     fields:
       - { label: Titolo dell’album, name: title, widget: string }
-      - { label: "Titolo su più righe (facoltativo)", name: titolo_righe, widget: text, required: false, hint: "Solo se vuoi andare a capo nella scheda dell’album nella pagina Fotogallery: riscrivi il titolo andando a capo dove preferisci. Nella pagina dell’album il titolo resta su una riga." }
+      - { label: "Titolo su più righe (facoltativo)", name: titolo_righe, widget: text, required: false, hint: "Solo se vuoi andare a capo nella scheda dell’album nella pagina Fotogallery: riscrivi il titolo andando a capo dove preferisci. Nella pagina dell’album il titolo resta su una riga, a meno che non attivi l’opzione qui sotto." }
+      - { label: "Vai a capo anche nella pagina dell’album", name: a_capo_pagina, widget: boolean, default: false, required: false }
       - { label: Data dell’evento, name: date, widget: datetime, time_format: false, format: YYYY-MM-DD, hint: "Serve a ordinare gli album: i più recenti compaiono per primi." }
       - { label: Foto di copertina, name: cover, widget: image, required: false, hint: "Se non la scegli, viene usata la prima foto dell’album." }
       - { label: Descrizione breve, name: descrizione, widget: text, required: false }
