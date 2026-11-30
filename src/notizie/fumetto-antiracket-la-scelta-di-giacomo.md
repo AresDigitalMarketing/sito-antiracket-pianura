@@ -1,10 +1,14 @@
 ---
-title: "Ecco “La scelta di Giacomo”, il primo Fumetto Antiracket di Pianura per la Legalità"
+title: Ecco “La scelta di Giacomo”, il primo Fumetto Antiracket di “Pianura per la Legalità”
+titolo_righe: ''
 date: 2026-01-30
 image: /uploads/notizie/fumetto-antiracket-la-scelta-di-giacomo.webp
-image_alt: ""
-excerpt: "Mercoledì 21 gennaio 2026, presso l’Istituto Comprensivo “Ferdinando Russo”, l’associazione antiracket “Pianura per la Legalità in memoria di Gigi e Paolo” ha presentato ufficialmente il suo primo Fumetto Antiracket, dal titolo “La scelta di Giacomo”, un progetto editoriale e culturale pensato per portare i valori della legalità, della denuncia e del coraggio direttamente ai più giovani."
+image_alt: ''
+excerpt: Mercoledì 21 gennaio 2026, presso l’Istituto Comprensivo “Ferdinando Russo”, l’associazione antiracket “Pianura per la Legalità in memoria di Gigi e Paolo” ha presentato ufficialmente il suo primo Fumetto Antiracket, dal titolo “La scelta di Giacomo”, un progetto editoriale e culturale pensato per portare i valori della legalità, della denuncia e del coraggio direttamente ai più giovani.
+video: ''
+galleria: []
 ---
+
 Mercoledì 21 gennaio 2026, presso l’**Istituto Comprensivo “Ferdinando Russo”**, l’associazione antiracket “Pianura per la Legalità in memoria di Gigi e Paolo” ha presentato ufficialmente il suo primo **Fumetto Antiracket**, dal titolo **“La scelta di Giacomo”**, un progetto editoriale e culturale pensato per portare i valori della legalità, della denuncia e del coraggio direttamente ai più giovani.
 
 L’iniziativa, accolta con grande interesse da alunni, docenti e famiglie, ha trasformato la mattinata in un momento di riflessione e approfondimento su temi delicati quali la lotta alle estorsioni e all’usura. Grazie alla narrazione a fumetti, “**La scelta di Giacomo**” racconta una storia di resistenza e solidarietà, portando all’attenzione dei lettori i valori fondanti dell’associazione: **coraggio**, **dignità**, **responsabilità collettiva** e **fiducia nelle istituzioni**.
