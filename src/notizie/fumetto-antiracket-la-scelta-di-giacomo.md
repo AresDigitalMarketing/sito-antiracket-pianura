@@ -1,5 +1,5 @@
 ---
-title: "Presentato “La scelta di Giacomo”, il primo Fumetto Antiracket di Pianura per la Legalità"
+title: "Ecco “La scelta di Giacomo”, il primo Fumetto Antiracket di Pianura per la Legalità"
 date: 2026-01-30
 image: /uploads/notizie/fumetto-antiracket-la-scelta-di-giacomo.webp
 image_alt: ""
