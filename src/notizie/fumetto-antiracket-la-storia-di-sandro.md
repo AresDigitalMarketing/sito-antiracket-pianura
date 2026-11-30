@@ -1,5 +1,5 @@
 ---
-title: "“Il profumo della libertà”, il nuovo Fumetto Antiracket presentato al Liceo Fonseca di Napoli"
+title: "“Il profumo della libertà”: presentato al Liceo Fonseca il nuovo Fumetto Antiracket"
 date: 2026-04-21
 image: /uploads/notizie/fumetto-antiracket-la-storia-di-sandro.webp
 image_alt: ""
