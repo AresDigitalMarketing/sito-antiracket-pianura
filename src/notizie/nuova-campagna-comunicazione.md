@@ -1,5 +1,5 @@
 ---
-title: "Al via la nuova campagna di comunicazione dell’associazione “Pianura per la Legalità”"
+title: "Al via la nuova campagna di comunicazione di “Pianura per la Legalità”"
 titolo_righe: ''
 date: 2026-07-01
 image: /uploads/notizie/nuova-campagna-comunicazione.webp
