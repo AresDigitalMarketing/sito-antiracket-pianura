@@ -1,5 +1,5 @@
 ---
-title: '“Pianura per la Legalità”: Luigi Cuomo eletto nuovo Presidente'
+title: 'Pianura per la Legalità: Luigi Cuomo eletto nuovo Presidente'
 titolo_righe: ''
 date: 2025-10-30
 image: /uploads/notizie/luigi-cuomo-nuovo-presidente.webp
