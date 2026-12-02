@@ -167,6 +167,7 @@ a.scheda:hover .scheda-titolo { color: var(--blu); }
 .rete .contenitore { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; padding-block: 44px; }
 .rete img { height: 110px; width: auto; }
 .rete p { margin: 0; flex: 1 1 340px; font-size: 18px; color: var(--testo-2); }
+@media (min-width: 1000px) { .rete .contenitore { gap: 24px 32px; } .rete img { height: 96px; } .rete p { font-size: 17px; } }
 
 /* Piè di pagina */
 .piede { background: var(--blu-scuro); color: #DDE2EC; font-size: 16px; }
