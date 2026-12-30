@@ -1,5 +1,5 @@
 ---
-title: L’Associazione Antiracket “Pianura per la Legalità” compie 20 anni
+title: L’associazione antiracket “Pianura per la Legalità” compie 20 anni
 titolo_righe: ''
 date: 2023-11-11
 image: /uploads/notizie/pianura-per-la-legalita-compie-20-anni.webp
