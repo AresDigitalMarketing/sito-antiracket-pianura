@@ -1,4 +1,12 @@
-# Vecchi indirizzi del sito WordPress → nuovi indirizzi
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Nomi dei file scelti nel pannello («Nome del file sul sito»)
+{%- for d in collections.documenti %}{% if d.data.nome_file %}
+{{ d | docUrl }}  {{ d.data.file }}  200{% endif %}{% endfor %}
+
+{% raw %}# Vecchi indirizzi del sito WordPress → nuovi indirizzi
 /fotogallery/presentazione-fumetto-la-scelta-di-giacomo/ /fotogallery/presentazione-la-scelta-di-giacomo/   301
 /fotogallery/presentazione-fumetto-la-scelta-di-giacomo /fotogallery/presentazione-la-scelta-di-giacomo/   301
 /fotogallery/patto-antiracket-i-c-massimo-troisi/      /fotogallery/patto-antiracket-massimo-troisi/   301
@@ -16,3 +24,4 @@
 /nuova-campagna-comunicazione          /2026/07/01/nuova-campagna-comunicazione/   301
 /2026/06/30/nuova-campagna-comunicazione/   /2026/07/01/nuova-campagna-comunicazione/   301
 /2026/06/30/nuova-campagna-comunicazione    /2026/07/01/nuova-campagna-comunicazione/   301
+{% endraw %}

@@ -144,6 +144,12 @@ collections:
         options: ["Associazione", "Convenzione Antiracket", "Patto Antiracket", "P.O.R. Campania", "Legge 124/2017", "Altro"]
         hint: "«Associazione» e «Altro» compaiono nella pagina Documenti; le altre sezioni compaiono nella pagina corrispondente (Convenzione, Patto, P.O.R. Campania, Legge 124/2017)."
       - { label: File, name: file, widget: file }
+      - label: Nome del file sul sito (facoltativo)
+        name: nome_file
+        widget: string
+        required: false
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Solo lettere minuscole, numeri e trattini, senza spazi (es. statuto-associazione)"]
+        hint: "Il nome con cui il file compare nell'indirizzo e con cui viene salvato da chi lo scarica, senza «.pdf». Esempio: scrivendo statuto-associazione il file diventa www.antiracketpianura.it/documenti/statuto-associazione.pdf. Lascia vuoto per usare il nome del file caricato. Il vecchio indirizzo continua a funzionare."
       - { label: Mostra la data accanto al titolo, name: mostra_data, widget: boolean, default: false, required: false }
 
   - name: pagine

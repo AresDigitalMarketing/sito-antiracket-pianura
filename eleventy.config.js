@@ -17,7 +17,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/uploads": "uploads" });
   eleventyConfig.addPassthroughCopy({ "src/admin": "admin" });
-  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
   eleventyConfig.addPassthroughCopy({
     "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2":
@@ -54,6 +53,15 @@ export default function (eleventyConfig) {
     return m ? m[1] : "";
   });
   eleventyConfig.addFilter("isPdf", (f) => /\.pdf($|\?)/i.test(f || ""));
+  // Indirizzo pubblico di un documento: quello scelto nel pannello («Nome del file sul sito»), se c'è
+  const docUrl = (d) => {
+    const f = (d && d.data && d.data.file) || "";
+    const ind = d && d.data && typeof d.data.nome_file === "string" && d.data.nome_file.trim();
+    if (!ind) return f;
+    const ext = (f.match(/\.([a-z0-9]+)(?:$|\?)/i) || [, "pdf"])[1].toLowerCase();
+    return `/documenti/${ind}.${ext}`;
+  };
+  eleventyConfig.addFilter("docUrl", docUrl);
   eleventyConfig.addFilter("estensione", (f) => {
     const m = String(f || "").match(/\.([a-z0-9]+)($|\?)/i);
     return m ? m[1].toUpperCase() : "FILE";
