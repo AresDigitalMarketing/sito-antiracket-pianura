@@ -4,8 +4,8 @@ title: Documenti
 permalink: /documenti/
 ---
 {%- import "schede.njk" as s -%}
-{#- Qui compaiono i documenti delle sezioni «Associazione» e «Altro»; gli altri sono nelle pagine Convenzione, Patto, P.O.R. Campania e Legge 124/2017 -#}
-{%- set elenco = (collections.documenti | perCategoria("Associazione")).concat(collections.documenti | perCategoria("Altro")) -%}
+{#- Qui compaiono i documenti delle sezioni «Associazione», «Fumetti Antiracket» e «Altro»; gli altri sono nelle pagine Convenzione, Patto, P.O.R. Campania e Legge 124/2017 -#}
+{%- set elenco = (collections.documenti | perCategoria("Associazione")).concat(collections.documenti | perCategoria("Fumetti Antiracket")).concat(collections.documenti | perCategoria("Altro")) -%}
 <div class="contenitore pagina-testa">
   <h1>Documenti</h1>
   <p>Tutti i documenti dell’associazione, da leggere e scaricare</p>

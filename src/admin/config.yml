@@ -141,8 +141,8 @@ collections:
       - label: Sezione
         name: categoria
         widget: select
-        options: ["Associazione", "Convenzione Antiracket", "Patto Antiracket", "P.O.R. Campania", "Legge 124/2017", "Altro"]
-        hint: "«Associazione» e «Altro» compaiono nella pagina Documenti; le altre sezioni compaiono nella pagina corrispondente (Convenzione, Patto, P.O.R. Campania, Legge 124/2017)."
+        options: ["Associazione", "Fumetti Antiracket", "Convenzione Antiracket", "Patto Antiracket", "P.O.R. Campania", "Legge 124/2017", "Altro"]
+        hint: "«Associazione», «Fumetti Antiracket» e «Altro» compaiono nella pagina Documenti; le altre sezioni compaiono nella pagina corrispondente (Convenzione, Patto, P.O.R. Campania, Legge 124/2017)."
       - { label: File, name: file, widget: file }
       - label: Nome del file sul sito (facoltativo)
         name: nome_file
